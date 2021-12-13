@@ -42,3 +42,10 @@
 - 예시 
 <pre><code>Feat: Add get data api function
 !BREAKING CHANGE: change API arguments</code></pre>
+
+# 브랜치 이름 형식(urclass 참고)
+|제목|내용|설명|
+|------|---|---|
+|테스트1|테스트2|테스트3|
+|테스트1|테스트2|테스트3|
+|테스트1|테스트2|테스트3|
