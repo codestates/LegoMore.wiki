@@ -44,8 +44,9 @@
 !BREAKING CHANGE: change API arguments</code></pre>
 
 # 브랜치 이름 형식(urclass 참고)
-|제목|내용|설명|
+|종류|사용패턴|특징|
 |------|---|---|
-|테스트1|테스트2|테스트3|
-|테스트1|테스트2|테스트3|
-|테스트1|테스트2|테스트3|
+|main|main|가장 최신의 배포된 버전|
+|dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
+|feature|feature/이슈번호-이름|dev에 병합|
+|hotfix|hotfix/이슈번호|메인에 병합|
