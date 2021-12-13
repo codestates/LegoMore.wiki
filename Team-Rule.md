@@ -30,3 +30,15 @@
   - camelCase 
 - 서버 파일명
   - kebab-case
+
+# 커밋 메시지 규칙(urclass 참고)
+1. 제목과 본문을 한 줄 띄워 분리해 주세요.
+2. 제목은 영문 기준 50자 이내로 적어주세요.
+3. 제목 첫글자를 대문자로 적어주세요.
+4. 제목 끝에 . 는 금지합니다.
+5. 제목은 명령어로 작성합니다.
+6. 본문은 50자마다 줄을 바꿔주세요.
+7. 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
+- 예시 
+<pre><code>Feat: Add get data api function
+!BREAKING CHANGE: change API arguments</code></pre>
