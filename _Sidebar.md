@@ -11,4 +11,4 @@
   * [API](https://github.com/codestates/LegoMore/wiki/API)
   * [UI Design](https://github.com/codestates/LegoMore/wiki/UI-Design)
   * [Final App View](https://github.com/codestates/LegoMore/wiki/Final-App-View)
-* 회의록
+* [회의록}(https://github.com/codestates/LegoMore/wiki/everyday-record)
