@@ -25,3 +25,8 @@
 <img src="https://img.shields.io/badge/BackEnd-E3000B?style=flat-square"/> <img src="https://img.shields.io/badge/김경훈-FFED00?style=flat-square"/> [<img src="https://img.shields.io/badge/gusdnvkfks-181717?style=flat-square&logo=GitHub&logoColor=white"/>](https://github.com/gusdnvkfks/)  
 <img src="https://img.shields.io/badge/FrontEnd-E3000B?style=flat-square"/> <img src="https://img.shields.io/badge/김장겸-FFED00?style=flat-square"/> [<img src="https://img.shields.io/badge/codedot21-181717?style=flat-square&logo=GitHub&logoColor=white"/>](https://github.com/codedot21/)  
 <img src="https://img.shields.io/badge/FrontEnd-E3000B?style=flat-square"/> <img src="https://img.shields.io/badge/오예림-FFED00?style=flat-square"/> [<img src="https://img.shields.io/badge/riaoh-181717?style=flat-square&logo=GitHub&logoColor=white"/>](https://github.com/riaoh/)
+
+## 레퍼런스
+- 번개장터 https://m.bunjang.co.kr/
+- 당근마켓 https://www.daangn.com/
+- 브릭나라 https://cafe.naver.com/bricknara
