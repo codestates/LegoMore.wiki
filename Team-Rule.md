@@ -104,4 +104,4 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 
 # node & npm 버전 통일
 - Node v16.13.0
-- NPM v8.1.0
+- NPM v8.3.0
