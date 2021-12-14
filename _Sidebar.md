@@ -8,7 +8,7 @@
   * [Wireframe](https://github.com/codestates/LegoMore/wiki/Wireframe)
   * [FlowChart](https://github.com/codestates/LegoMore/wiki/FlowChart)
   * [DB schema](https://github.com/codestates/LegoMore/wiki/DB-schema)
-  * [API](https://legomore.gitbook.io/legomore/)
+  * [API Documents](https://legomore.gitbook.io/legomore/)
   * [UI Design](https://github.com/codestates/LegoMore/wiki/UI-Design)
   * [Final App View](https://github.com/codestates/LegoMore/wiki/Final-App-View)
 * [회의록](https://github.com/codestates/LegoMore/wiki/everyday-record)
