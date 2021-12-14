@@ -1,1 +1,1 @@
-[API 문서](https://legomore.gitbook.io/legomore/)
+[API 문서](https://legomore.gitbook.io/legomore/_blank)
