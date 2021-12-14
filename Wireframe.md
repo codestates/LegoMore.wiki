@@ -13,5 +13,3 @@
 ![마이페이지](https://user-images.githubusercontent.com/85673812/145918364-18b05a30-c9b7-404f-b1b5-253e537c32ee.png)
 
 ![수정 및 삭제](https://user-images.githubusercontent.com/85673812/145918466-9ae13318-afba-42a2-9ac0-dbbf26a14b3f.png)
-
-![관리자 페이지](https://user-images.githubusercontent.com/85673812/145918484-76290df1-293e-4412-b1f2-ac17c12d77ef.png)
