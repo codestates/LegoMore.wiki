@@ -1,5 +1,2 @@
-[Google][]
-
-# link define
-https://legomore.gitbook.io/legomore/
+<https://legomore.gitbook.io/legomore/>
 
