@@ -3,7 +3,7 @@
   * [Worklog](https://github.com/codestates/LegoMore/wiki/Worklog)
   * [Team Rule](https://github.com/codestates/LegoMore/wiki/Team-Rule)
 * 기획
-  * [기획의도] (https://github.com/codestates/LegoMore/wiki/Kick)
+  * [기획의도](https://github.com/codestates/LegoMore/wiki/Kick)
   * [Requirements](https://github.com/codestates/LegoMore/wiki/Requirements)
   * [Prototype](https://github.com/codestates/LegoMore/wiki/Prototype)
   * [Wireframe](https://github.com/codestates/LegoMore/wiki/Wireframe)
