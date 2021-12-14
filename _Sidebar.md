@@ -6,7 +6,7 @@
   * [Requirements](https://github.com/codestates/LegoMore/wiki/Requirements)
   * [Prototype](https://github.com/codestates/LegoMore/wiki/Prototype)
   * [Wireframe](https://github.com/codestates/LegoMore/wiki/Wireframe)
-  * [FlowChart](https://github.com/codestates/LegoMore/wiki/FlowChart)
+  * [Flowchart](https://github.com/codestates/LegoMore/wiki/FlowChart)
   * [DB schema](https://github.com/codestates/LegoMore/wiki/DB-schema)
   * [API Documents](https://legomore.gitbook.io/legomore/)
   * [UI Design](https://github.com/codestates/LegoMore/wiki/UI-Design)
