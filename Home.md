@@ -13,7 +13,7 @@
 절대 놓치지 마세요
 
 ## Tech Stack
-![undefined](https://user-images.githubusercontent.com/87621370/146113366-396e5b7e-6868-4bb0-9553-64dea6cf6397.png)
+![undefined (1)](https://user-images.githubusercontent.com/87621370/146217371-bb41f93d-7b05-4426-b64f-768077c2fb9f.png)
 
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/>  <img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React Router&logoColor=white"/>  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/>
 
