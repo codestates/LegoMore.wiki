@@ -3,13 +3,10 @@
   * [Worklog](https://github.com/codestates/LegoMore/wiki/Worklog)
   * [Team Rule](https://github.com/codestates/LegoMore/wiki/Team-Rule)
 * 기획
-  * [기획의도](https://github.com/codestates/LegoMore/wiki/Kick)
   * [Requirements](https://github.com/codestates/LegoMore/wiki/Requirements)
   * [Prototype](https://github.com/codestates/LegoMore/wiki/Prototype)
   * [Wireframe](https://github.com/codestates/LegoMore/wiki/Wireframe)
   * [Flowchart](https://github.com/codestates/LegoMore/wiki/FlowChart)
   * [DB schema](https://github.com/codestates/LegoMore/wiki/DB-schema)
   * [API Documents](https://legomore.gitbook.io/legomore/)
-  * [UI Design](https://github.com/codestates/LegoMore/wiki/UI-Design)
-  * [Final App View](https://github.com/codestates/LegoMore/wiki/Final-App-View)
 * [회의록](https://github.com/codestates/LegoMore/wiki/everyday-record)
