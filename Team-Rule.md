@@ -30,23 +30,20 @@
   - PascalCase 
 - 컴포넌트가 아닌 파일명
   - camelCase 
-- 서버 파일명
-  - kebab-case
 
-# 커밋 메시지 규칙(urclass 참고)
+# 커밋 메시지 규칙
 - Feat: Add / Delete / Edit (기능명) feature                       
 - Chore: Build component 
 
-# 브랜치 이름 형식(urclass 참고)
+# 브랜치 이름 형식
 |종류|사용패턴|특징|
 |------|---|---|
 |main|main|가장 최신의 배포된 버전|
 |dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
 |feature|feature/이슈번호-이름|dev에 병합|
 
-# PR 형식(urclass 참고)
-- PR 제목
-Client] edit: 
+# PR 규칙
+<pre>[Client / Server / Common] add / Delete / edit: </pre>
 
 <pre><code>### PR 타입(하나 이상의 PR 타입을 선택해주세요)
 -[] 기능 추가
