@@ -43,7 +43,6 @@
 |main|main|가장 최신의 배포된 버전|
 |dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
 |feature|feature/이슈번호-이름|dev에 병합|
-|hotfix|hotfix/이슈번호|메인에 병합|
 
 # PR 형식(urclass 참고)
 -
@@ -62,7 +61,6 @@ feat/login -> dev
 ### 변경 사항
 
 ### 테스트 결과
-
 
 # node & npm 버전 통일
 - Node v16.13.0
