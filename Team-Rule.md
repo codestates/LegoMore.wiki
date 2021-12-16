@@ -45,7 +45,6 @@
 |feature|feature/이슈번호-이름|dev에 병합|
 
 # PR 형식(urclass 참고)
--
 - PR 제목
 Client] edit: 
 
