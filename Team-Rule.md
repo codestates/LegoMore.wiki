@@ -32,7 +32,9 @@
   - camelCase 
 
 # 커밋 메시지 규칙
-- Feat: Add / Delete / Edit (기능명) feature                       
+<pre>
+- Feat: Add / Delete / Update (기능명) feature   </pre>
+                    
 - Chore: Build component 
 
 # 브랜치 이름 형식
@@ -43,7 +45,7 @@
 |feature|feature/이슈번호-이름|dev에 병합|
 
 # PR 규칙
-<pre>[Client / Server / Common] add / delete / edit: </pre>
+<pre>[Client / Server / Common] Add / Delete / Update (기능명) feature  </pre>
 
 <pre><code>### PR 타입(하나 이상의 PR 타입을 선택해주세요)
 -[] 기능 추가, 삭제, 수정 
