@@ -33,9 +33,9 @@
 
 # 커밋 메시지 규칙
 <pre>
-- Feat: Add / Delete / Update (기능명) feature   </pre>
+Feat: Add / Delete / Update (기능명) feature   </pre>
                     
-- Chore: Build component 
+Chore: Build component 
 
 # 브랜치 이름 형식
 |종류|사용패턴|특징|
