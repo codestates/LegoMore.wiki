@@ -48,15 +48,14 @@
 <pre>[Client / Server / Common] Add / Delete / Update (기능명) feature  </pre>
 
 <pre><code>### PR 타입(하나 이상의 PR 타입을 선택해주세요)
--[] 기능 추가, 삭제, 수정 
--[] 의존성, 환경 변수, 빌드 업데이트
+- [ ] 기능 추가, 삭제, 수정 
+- [ ] 의존성, 환경 변수, 빌드 업데이트
 
 ### 반영 브랜치
-feat/login -> dev
+dev -> dev
 
 ### 변경 사항
 
-### 테스트 결과
 </pre>
 
 # node & npm 버전 통일
