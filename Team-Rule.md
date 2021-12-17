@@ -46,7 +46,7 @@
 # PR 규칙
 <pre>[Client / Server / Common] Add / Delete / Update (기능명) feature  </pre>
 
-<pre><code>### PR 타입(하나 이상의 PR 타입을 선택해주세요)
+<pre><code>### PR 타입
 - [ ] 기능 추가
 - [ ] 기능 삭제
 - [ ] 기능 수정 
