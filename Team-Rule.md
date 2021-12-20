@@ -53,8 +53,7 @@
 - [ ] 의존성, 환경 변수, 빌드 업데이트
 
 ### 반영 브랜치
-- [ ] feature/fe
-- [ ] feature/be
+- [ ] feature/기능별 -> feature/기능별 
 
 ### 변경 사항
 
