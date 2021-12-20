@@ -40,8 +40,8 @@
 |종류|사용패턴|특징|
 |------|---|---|
 |main|main|가장 최신의 배포된 버전|
-|dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
-|feature|feature/fe, be|dev에 병합|
+|dev|dev|
+|feature|feature
 
 # PR 규칙
 <pre>[Client / Server / Common] Add / Delete / Update (기능명) feature  </pre>
@@ -53,7 +53,7 @@
 - [ ] 의존성, 환경 변수, 빌드 업데이트
 
 ### 반영 브랜치
-- [ ] feature/기능별 -> feature/기능별 
+- [ ] feature/기능별 -> dev
 
 ### 변경 사항
 
